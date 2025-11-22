@@ -1,0 +1,15 @@
+<template>
+  <div>
+    <h1>Home</h1>
+    <p>{{ userStore.userData?.email }}</p>
+  </div>
+</template>
+
+<!-- <style lang="scss" scoped></style> -->
+<script setup>
+import { useUserStore } from '../stores/user';
+
+
+const userStore =useUserStore()
+
+</script>
